@@ -1,0 +1,29 @@
+# Dancehall: 92-106 BPM, kick on 1, the "a" of 1 and 3, snare on 2 and 4, busy 16th hats.
+# D18 grid "dancehall".
+name: dancehall
+title: Dancehall
+aliases: [dance hall, riddim, bashment]
+tempo: {min: 92, max: 106, default: 100}
+swing: 52
+key: {mode: minor, common: [A minor, D minor, G minor]}
+session_players: []
+loop_genre: reggaeton
+parts:
+  drums: [Rough Riddim, Platinum Cuts, Trap Heat]
+  bass: [808 Bass, Deep Groove Synth Bass]
+  keys: [Pop Producer Keys, Mellow Vibe Piano]
+  pad: [Classic Analog Pad]
+loops:
+  - {genre: reggaeton, instrument: Drums, bpm: 90-106}
+  - {genre: reggaeton, instrument: Keyboards}
+progressions: reggaeton
+arrangement:
+  - {section: intro, bars: 4}
+  - {section: verse, bars: 16}
+  - {section: hook, bars: 8}
+  - {section: verse, bars: 16}
+  - {section: hook, bars: 8}
+  - {section: outro, bars: 4}
+mix: {drums: 0, bass: -2, keys: -6, pad: -12}
+# D6: effects into each lift (hook/chorus/drop): swell (reverse cymbal), riser, sweep (filter)
+transitions: [swell, riser, sweep]

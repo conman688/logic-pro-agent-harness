@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+.claude/settings.local.json
+*.logicx/
+*.wav
+*.aif
+*.aiff

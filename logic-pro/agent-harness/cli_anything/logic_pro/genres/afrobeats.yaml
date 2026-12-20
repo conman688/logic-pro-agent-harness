@@ -1,0 +1,29 @@
+# Afrobeats: 98-112 BPM, a rim pattern in 3-3-2, kick on 1 and the "and" of 2, busy shaker hats.
+# D18 grid "afrobeats".
+name: afrobeats
+title: Afrobeats
+aliases: [afrobeat, afro beats, afro beat, afropop, afro pop]
+tempo: {min: 98, max: 112, default: 104}
+swing: 54
+key: {mode: minor, common: [A minor, G minor, C major]}
+session_players: []
+loop_genre: reggaeton
+parts:
+  drums: [Platinum Cuts, House Heads, Pure House]
+  bass: [Deep Groove Synth Bass, Contemporary Soul, Agile Synth Bass]
+  keys: [Mellow Vibe Piano, Pop Producer Keys, House Chords]
+  pad: [Classic Analog Pad]
+loops:
+  - {genre: reggaeton, instrument: Drums, bpm: 90-112}
+  - {genre: pop, instrument: Keyboards}
+progressions: pop
+arrangement:
+  - {section: intro, bars: 4}
+  - {section: verse, bars: 16}
+  - {section: hook, bars: 8}
+  - {section: verse, bars: 16}
+  - {section: hook, bars: 8}
+  - {section: outro, bars: 4}
+mix: {drums: 0, bass: -3, keys: -6, pad: -12}
+# D6: effects into each lift (hook/chorus/drop): swell (reverse cymbal), riser, sweep (filter)
+transitions: [swell, riser, sweep]

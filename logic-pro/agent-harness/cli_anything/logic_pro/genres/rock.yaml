@@ -1,0 +1,32 @@
+# Rock: live kit, driving bass, overdriven guitars or organ.
+name: rock
+title: Rock
+aliases: [pop rock, indie rock, classic rock]
+tempo: {min: 90, max: 150, default: 120}
+swing: 50
+key: {mode: major, common: [E major, A major, D major, G major]}
+session_players: [Pop Rock, Retro Rock, Indie Rock, Hard Rock]
+loop_genre: rock
+parts:
+  drums: [SoCal, Retro Rock, Brooklyn, Heavy, Roots]
+  bass: [Retro Crunch, Simple Foundation, Punchy Bottom, Rock Legend]
+  guitar: [Hard Rock, Acoustic Guitar]
+  keys: [Classic Rock Organ, Hard Rock Organ, Tonewheel Organ]
+loops:
+  - {genre: rock, instrument: Guitars}
+  - {genre: rock, instrument: Drums}
+  - {genre: rock, instrument: Bass}
+patterns: []
+progressions: rock
+arrangement:
+  - {section: intro, bars: 4}
+  - {section: verse, bars: 16}
+  - {section: chorus, bars: 8}
+  - {section: verse, bars: 16}
+  - {section: chorus, bars: 8}
+  - {section: solo, bars: 8}
+  - {section: chorus, bars: 8}
+  - {section: outro, bars: 4}
+mix: {drums: 0, bass: -3, guitar: -3, keys: -8}
+# D6: effects into each lift (hook/chorus/drop): swell (reverse cymbal), riser, sweep (filter)
+transitions: [swell]

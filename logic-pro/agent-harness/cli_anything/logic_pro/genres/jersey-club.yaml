@@ -1,0 +1,29 @@
+# Jersey club: 136-145 BPM, bouncing kick triplets, claps on 2 and 4, kick rolls into the next bar.
+# D18 grid "jersey-club".
+name: jersey-club
+title: Jersey Club
+aliases: [jersey club, jersey, club beat]
+tempo: {min: 136, max: 145, default: 140}
+swing: 50
+key: {mode: minor, common: [F minor, G minor, A minor]}
+session_players: []
+loop_genre: trap
+parts:
+  drums: [Trap Heat, House Heads, 808 Flex]
+  bass: [808 Bass, Deep 808 Bass]
+  keys: [Pop Producer Keys, House Chords]
+  pad: [Classic Analog Pad]
+loops:
+  - {genre: trap, instrument: Drums, bpm: 130-150}
+  - {genre: house, instrument: Keyboards}
+progressions: edm
+arrangement:
+  - {section: intro, bars: 4}
+  - {section: verse, bars: 8}
+  - {section: hook, bars: 8}
+  - {section: verse, bars: 8}
+  - {section: hook, bars: 8}
+  - {section: outro, bars: 4}
+mix: {drums: 0, bass: -1, keys: -7, pad: -12}
+# D6: effects into each lift (hook/chorus/drop): swell (reverse cymbal), riser, sweep (filter)
+transitions: [swell, riser, sweep]

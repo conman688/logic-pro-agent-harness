@@ -1,0 +1,29 @@
+# Drum & bass: 170-176 BPM, two-step kick (1 and the "and" of 3), snare on 2 and 4, ghosted snares.
+# D18 grid "drum-and-bass".
+name: drum-and-bass
+title: Drum & Bass
+aliases: [drum and bass, drum n bass, drum & bass, dnb, d&b, jungle, liquid dnb]
+tempo: {min: 168, max: 178, default: 174}
+swing: 50
+key: {mode: minor, common: [F minor, E minor, G minor]}
+session_players: []
+loop_genre: electronic
+parts:
+  drums: [Festival Drop, Hyper Drop, Ibiza Tech]
+  bass: [Deep Techno FM Bass, Agile Synth Bass, Deep Groove Synth Bass]
+  keys: [House Chords, Dark Lo-Fi Piano]
+  pad: [Classic Analog Pad, Analog Poly Ensemble]
+loops:
+  - {genre: electronic, instrument: Drums, bpm: 165-178}
+  - {genre: electronic, instrument: Keyboards}
+progressions: edm
+arrangement:
+  - {section: intro, bars: 16}
+  - {section: build, bars: 8}
+  - {section: drop, bars: 16}
+  - {section: breakdown, bars: 8}
+  - {section: drop, bars: 16}
+  - {section: outro, bars: 8}
+mix: {drums: 0, bass: -1, keys: -7, pad: -10}
+# D6: effects into each lift (hook/chorus/drop): swell (reverse cymbal), riser, sweep (filter)
+transitions: [swell, riser, sweep]

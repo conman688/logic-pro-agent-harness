@@ -1,0 +1,30 @@
+# Lo-fi hip hop: slow, swung, soft drums, warm worn keys, gentle bass.
+name: lo-fi
+title: Lo-fi Hip Hop
+aliases: [lofi, lo fi, chillhop, study beats]
+tempo: {min: 70, max: 90, default: 80}
+swing: 58
+key: {mode: minor, common: [A minor, D minor, E minor, F major]}
+session_players: [Boom Bap]
+loop_genre: lofi
+parts:
+  drums: [Dusty Fingers, Dusty Road, Future Breaks]
+  bass: [Vintage Soul, Solid Soul Electric Bass, Simple Foundation]
+  keys: [Worn Tape Piano, Dark Lo-Fi Piano, Old-Time Recording Keys, Wurlitzer Classic, Chilled Clav]
+  pad: [Chill Out, Comfort, Autumn Haze]
+  fx: [Fairy Dust]
+loops:
+  - {genre: lofi, instrument: Keyboards}
+  - {genre: lofi, instrument: Drums}
+  - {genre: hip hop, instrument: Keyboards, bpm: 70-90}
+patterns: []
+progressions: lofi
+arrangement:
+  - {section: intro, bars: 4}
+  - {section: a, bars: 16}
+  - {section: b, bars: 8}
+  - {section: a, bars: 16}
+  - {section: outro, bars: 4}
+mix: {drums: -2, bass: -4, keys: 0, pad: -10, fx: -14}
+# D6: effects into each lift (hook/chorus/drop): swell (reverse cymbal), riser, sweep (filter)
+transitions: [swell, sweep]

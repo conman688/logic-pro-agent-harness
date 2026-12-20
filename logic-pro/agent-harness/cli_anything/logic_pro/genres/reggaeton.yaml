@@ -1,0 +1,30 @@
+# Reggaeton / dembow: the dembow rhythm at 88-100 BPM, deep bass, minor keys.
+name: reggaeton
+title: Reggaeton / Dembow
+aliases: [dembow, latin urban, perreo]
+tempo: {min: 88, max: 100, default: 95}
+swing: 52
+key: {mode: minor, common: [A minor, F# minor, G minor, D minor]}
+session_players: [Latin]
+loop_genre: reggaeton
+parts:
+  drums: [Dembow, Trap Heat, 808 Flex]
+  bass: [808 Bass, Deep 808 Bass, Deep Groove Synth Bass]
+  keys: [Pop Producer Keys, Mellow Vibe Piano]
+  pluck: [Plucked Nylon Guitar, Pumping Pluck]
+  pad: [Classic Analog Pad]
+loops:
+  - {genre: reggaeton}
+  - {genre: reggaeton, instrument: Drums}
+patterns: [Deep Dembow Beat]
+progressions: reggaeton
+arrangement:
+  - {section: intro, bars: 4}
+  - {section: verse, bars: 16}
+  - {section: hook, bars: 8}
+  - {section: verse, bars: 16}
+  - {section: hook, bars: 8}
+  - {section: outro, bars: 4}
+mix: {drums: 0, bass: -1, keys: -7, pluck: -6, pad: -12}
+# D6: effects into each lift (hook/chorus/drop): swell (reverse cymbal), riser, sweep (filter)
+transitions: [swell, riser, sweep]

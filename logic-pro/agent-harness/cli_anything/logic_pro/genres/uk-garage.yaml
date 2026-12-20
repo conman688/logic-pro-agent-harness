@@ -1,0 +1,29 @@
+# UK garage (2-step): 130-136 BPM, shuffled hats, the kick skips beat 3, warm chords and sub bass.
+# D18 grid "uk-garage"; Logic has no garage Drummer style, so the drums are programmed.
+name: uk-garage
+title: UK Garage
+aliases: [uk garage, ukg, 2-step, 2 step, two step, garage]
+tempo: {min: 128, max: 138, default: 132}
+swing: 62
+key: {mode: minor, common: [F minor, G minor, A minor]}
+session_players: []
+loop_genre: house
+parts:
+  drums: [House Heads, Pure House, Ibiza Tech]
+  bass: [Deep Groove Synth Bass, Agile Synth Bass, Classic Slap House Bass]
+  keys: [House Chords, Classic House Organ]
+  pad: [Classic Analog Pad, Analog Poly Ensemble]
+loops:
+  - {genre: house, instrument: Drums, bpm: 125-138}
+  - {genre: house, instrument: Keyboards}
+progressions: house
+arrangement:
+  - {section: intro, bars: 8}
+  - {section: verse, bars: 16}
+  - {section: hook, bars: 16}
+  - {section: verse, bars: 16}
+  - {section: hook, bars: 16}
+  - {section: outro, bars: 8}
+mix: {drums: 0, bass: -2, keys: -6, pad: -12}
+# D6: effects into each lift (hook/chorus/drop): swell (reverse cymbal), riser, sweep (filter)
+transitions: [swell, riser, sweep]

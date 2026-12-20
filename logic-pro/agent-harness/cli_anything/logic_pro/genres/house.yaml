@@ -1,0 +1,31 @@
+# House: four on the floor at 120-128 BPM, offbeat hats, organ/piano chords, bouncing bass.
+name: house
+title: House
+aliases: [deep house, tech house, classic house, electronic, edm, dance]
+tempo: {min: 118, max: 128, default: 124}
+swing: 54
+key: {mode: minor, common: [A minor, F minor, G minor, C major]}
+session_players: [Modern House, Tech House]
+loop_genre: house
+parts:
+  drums: [House Heads, Pure House, Deep Bass House, Ibiza Tech, Bright Bass House]
+  bass: [Classic Slap House Bass, Acid House Bass, Deep Groove Synth Bass, Agile Synth Bass]
+  keys: [Classic House Organ, House Chords, Deluxe Classic]
+  pluck: [House Arp Plucks, Pumping Pluck, Main Room Pluck Lead]
+  pad: [Classic Analog Pad, Analog Poly Ensemble]
+loops:
+  - {genre: house, instrument: Drums, bpm: 118-128}
+  - {genre: house, instrument: Bass}
+  - {genre: house, instrument: Keyboards}
+patterns: [Deep House Bump, Instant House Bass 01, Instant House Bass 02]
+progressions: house
+arrangement:
+  - {section: intro, bars: 16}
+  - {section: build, bars: 8}
+  - {section: drop, bars: 16}
+  - {section: break, bars: 16}
+  - {section: drop, bars: 16}
+  - {section: outro, bars: 16}
+mix: {drums: 0, bass: -2, keys: -6, pluck: -8, pad: -12}
+# D6: effects into each lift (hook/chorus/drop): swell (reverse cymbal), riser, sweep (filter)
+transitions: [swell, riser, sweep]

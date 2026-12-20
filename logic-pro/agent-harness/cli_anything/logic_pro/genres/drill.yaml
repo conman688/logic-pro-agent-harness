@@ -1,0 +1,34 @@
+# Drill (UK/NY): 138-146 BPM in half time, a snare on beat 3, sliding 808 kicks, triplet hat rolls.
+# D18 grid "drill"; no Drummer style plays it.
+name: drill
+title: Drill
+aliases: [uk drill, ny drill, brooklyn drill]
+tempo: {min: 138, max: 146, default: 142, feel: half-time}
+swing: 50
+key: {mode: minor, common: [C# minor, F minor, G minor]}
+session_players: []
+loop_genre: trap
+parts:
+  drums: [Trap Heat, 808 Flex, Modern 808, Tight Trap]
+  bass: [808 Bass, Deep 808 Bass, Chrome 808 Bass]
+  keys: [Dark Lo-Fi Piano, Mellow Vibe Piano]
+  pad: [Dark Abyss, Cinematic Suspense]
+  motif: [Music Box, Toy Glockenspiel, Gentle Sine Bells]
+  counter: [Flute Solo, Mellotron Flute]
+# H2: parts beyond one Keys track (song.LAYER_ROLES); the pad layer takes `pad`, else `strings`
+layers: [motif, counter, pad]
+loops:
+  - {genre: trap, instrument: Drums, bpm: 130-150}
+  - {genre: trap, instrument: Keyboards}
+progressions: trap
+arrangement:
+  - {section: intro, bars: 4}
+  - {section: hook, bars: 8}
+  - {section: verse, bars: 16}
+  - {section: hook, bars: 8}
+  - {section: verse, bars: 16}
+  - {section: hook, bars: 8}
+  - {section: outro, bars: 4}
+mix: {drums: 0, bass: 0, keys: -7, pad: -12}
+# D6: effects into each lift (hook/chorus/drop): swell (reverse cymbal), riser, sweep (filter)
+transitions: [swell, riser, sweep]

@@ -1,0 +1,527 @@
+{
+  "80s Pop Synth Brass": {
+    "ref_hz": 2104,
+    "cc0_hz": 220,
+    "cc127_hz": 4369,
+    "ratio": 19.82,
+    "home": 64,
+    "home_hz": 2188,
+    "level_db": -22.9
+  },
+  "Above The Clouds": {
+    "ref_hz": 2074,
+    "cc0_hz": 2263,
+    "cc127_hz": 2370,
+    "ratio": 1.05,
+    "home": 64,
+    "home_hz": 2048,
+    "level_db": -53.0
+  },
+  "Acoustic Guitar": {
+    "ref_hz": 1129,
+    "cc0_hz": 1129,
+    "cc127_hz": 1129,
+    "ratio": 1.0,
+    "home": 120,
+    "home_hz": 1129,
+    "level_db": -26.2
+  },
+  "Ambient Lead": {
+    "ref_hz": 1545,
+    "cc0_hz": 874,
+    "cc127_hz": 6891,
+    "ratio": 7.89,
+    "home": 60,
+    "home_hz": 1405,
+    "level_db": -27.2
+  },
+  "Amplified Piano": {
+    "ref_hz": 923,
+    "cc0_hz": 923,
+    "cc127_hz": 923,
+    "ratio": 1.0,
+    "home": 56,
+    "home_hz": 923,
+    "level_db": -24.4
+  },
+  "Analog Poly Ensemble": {
+    "ref_hz": 3043,
+    "cc0_hz": 2022,
+    "cc127_hz": 4425,
+    "ratio": 2.19,
+    "home": 68,
+    "home_hz": 3052,
+    "level_db": -21.0
+  },
+  "Analog Waves": {
+    "ref_hz": 672,
+    "cc0_hz": 614,
+    "cc127_hz": 4288,
+    "ratio": 6.99,
+    "home": 12,
+    "home_hz": 674,
+    "level_db": -23.3
+  },
+  "Anthemic Lead": {
+    "ref_hz": 3941,
+    "cc0_hz": 705,
+    "cc127_hz": 3878,
+    "ratio": 5.5,
+    "home": 64,
+    "home_hz": 3938,
+    "level_db": -23.3
+  },
+  "Authentic Strings": {
+    "ref_hz": 1989,
+    "cc0_hz": 687,
+    "cc127_hz": 5424,
+    "ratio": 7.9,
+    "home": 64,
+    "home_hz": 2071,
+    "level_db": -25.8
+  },
+  "Autumn Haze": {
+    "ref_hz": 616,
+    "cc0_hz": 406,
+    "cc127_hz": 642,
+    "ratio": 1.58,
+    "home": 52,
+    "home_hz": 615,
+    "level_db": -23.4
+  },
+  "Beyond Deep Skies": {
+    "ref_hz": 746,
+    "cc0_hz": 726,
+    "cc127_hz": 752,
+    "ratio": 1.04,
+    "home": 32,
+    "home_hz": 746,
+    "level_db": -35.5
+  },
+  "Bleepy Lead": {
+    "ref_hz": 5237,
+    "cc0_hz": 1936,
+    "cc127_hz": 5271,
+    "ratio": 2.72,
+    "home": 96,
+    "home_hz": 5235,
+    "level_db": -27.9
+  },
+  "Bright Suitcase": {
+    "ref_hz": 732,
+    "cc0_hz": 748,
+    "cc127_hz": 730,
+    "ratio": 0.98,
+    "home": 36,
+    "home_hz": 732,
+    "level_db": -24.8
+  },
+  "Chill Out": {
+    "ref_hz": 1455,
+    "cc0_hz": 1399,
+    "cc127_hz": 1691,
+    "ratio": 1.21,
+    "home": 40,
+    "home_hz": 1444,
+    "level_db": -30.5
+  },
+  "Chilled Clav": {
+    "ref_hz": 233,
+    "cc0_hz": 302,
+    "cc127_hz": 467,
+    "ratio": 1.54,
+    "home": 4,
+    "home_hz": 236,
+    "level_db": -28.5
+  },
+  "Chord Swell Riser": {
+    "ref_hz": 520,
+    "cc0_hz": 521,
+    "cc127_hz": 2072,
+    "ratio": 3.98,
+    "home": 0,
+    "home_hz": 521,
+    "level_db": -66.7
+  },
+  "Cinematic Suspense": {
+    "ref_hz": 481,
+    "cc0_hz": 399,
+    "cc127_hz": 2008,
+    "ratio": 5.03,
+    "home": 32,
+    "home_hz": 472,
+    "level_db": -27.4
+  },
+  "Classic Analog Pad": {
+    "ref_hz": 902,
+    "cc0_hz": 676,
+    "cc127_hz": 4087,
+    "ratio": 6.05,
+    "home": 64,
+    "home_hz": 866,
+    "level_db": -32.2
+  },
+  "Classic House Organ": {
+    "ref_hz": 680,
+    "cc0_hz": 288,
+    "cc127_hz": 1022,
+    "ratio": 3.55,
+    "home": 64,
+    "home_hz": 679,
+    "level_db": -23.1
+  },
+  "Classic Pad": {
+    "ref_hz": 326,
+    "cc0_hz": 251,
+    "cc127_hz": 4571,
+    "ratio": 18.21,
+    "home": 60,
+    "home_hz": 321,
+    "level_db": -24.6
+  },
+  "Classic Rave Chord": {
+    "ref_hz": 5559,
+    "cc0_hz": 938,
+    "cc127_hz": 5551,
+    "ratio": 5.92,
+    "home": 112,
+    "home_hz": 5562,
+    "level_db": -25.7
+  },
+  "Classic Rock Organ": {
+    "ref_hz": 601,
+    "cc0_hz": 598,
+    "cc127_hz": 869,
+    "ratio": 1.45,
+    "home": 64,
+    "home_hz": 603,
+    "level_db": -24.5
+  },
+  "Classic Suitcase Mk IV": {
+    "ref_hz": 362,
+    "cc0_hz": 362,
+    "cc127_hz": 362,
+    "ratio": 1.0,
+    "home": 4,
+    "home_hz": 362,
+    "level_db": -21.3
+  },
+  "Comfort": {
+    "ref_hz": 3241,
+    "cc0_hz": 732,
+    "cc127_hz": 3498,
+    "ratio": 4.78,
+    "home": 96,
+    "home_hz": 3262,
+    "level_db": -24.6
+  },
+  "Cosmic Impacts": {
+    "ref_hz": 5237,
+    "cc0_hz": 5238,
+    "cc127_hz": 5236,
+    "ratio": 1.0,
+    "home": 56,
+    "home_hz": 5237,
+    "level_db": -19.2
+  },
+  "Curious Hammers": {
+    "ref_hz": 880,
+    "cc0_hz": 866,
+    "cc127_hz": 1288,
+    "ratio": 1.49,
+    "home": 0,
+    "home_hz": 879,
+    "level_db": -19.0
+  },
+  "Dark Abyss": {
+    "ref_hz": 805,
+    "cc0_hz": 506,
+    "cc127_hz": 802,
+    "ratio": 1.59,
+    "home": 116,
+    "home_hz": 802,
+    "level_db": -42.7
+  },
+  "Dark Edge Lead": {
+    "ref_hz": 3760,
+    "cc0_hz": 860,
+    "cc127_hz": 3737,
+    "ratio": 4.34,
+    "home": 104,
+    "home_hz": 3771,
+    "level_db": -26.0
+  },
+  "Dark Lo-Fi Piano": {
+    "ref_hz": 575,
+    "cc0_hz": 575,
+    "cc127_hz": 575,
+    "ratio": 1.0,
+    "home": 52,
+    "home_hz": 575,
+    "level_db": -24.0
+  },
+  "Deep Ambient Stack": {
+    "ref_hz": 4160,
+    "cc0_hz": 4235,
+    "cc127_hz": 4185,
+    "ratio": 0.99,
+    "home": 124,
+    "home_hz": 4185,
+    "level_db": -18.5
+  },
+  "Deep Techno Chords": {
+    "ref_hz": 1493,
+    "cc0_hz": 1231,
+    "cc127_hz": 2987,
+    "ratio": 2.43,
+    "home": 64,
+    "home_hz": 1461,
+    "level_db": -20.7
+  },
+  "Deluxe Classic": {
+    "ref_hz": 530,
+    "cc0_hz": 530,
+    "cc127_hz": 530,
+    "ratio": 1.0,
+    "home": 32,
+    "home_hz": 530,
+    "level_db": -21.9
+  },
+  "Deluxe Modern": {
+    "ref_hz": 645,
+    "cc0_hz": 639,
+    "cc127_hz": 638,
+    "ratio": 1.0,
+    "home": 104,
+    "home_hz": 644,
+    "level_db": -23.0
+  },
+  "Detroit Chord Riff": {
+    "ref_hz": 3259,
+    "cc0_hz": 1516,
+    "cc127_hz": 6047,
+    "ratio": 3.99,
+    "home": 0,
+    "home_hz": 3296,
+    "level_db": -23.7
+  },
+  "Detroit Chords": {
+    "ref_hz": 770,
+    "cc0_hz": 1389,
+    "cc127_hz": 1167,
+    "ratio": 0.84,
+    "home": 56,
+    "home_hz": 769,
+    "level_db": -28.4
+  },
+  "Dusty Strings": {
+    "ref_hz": 822,
+    "cc0_hz": 752,
+    "cc127_hz": 797,
+    "ratio": 1.06,
+    "home": 112,
+    "home_hz": 822,
+    "level_db": -31.2
+  },
+  "Fairy Dust": {
+    "ref_hz": 582,
+    "cc0_hz": 564,
+    "cc127_hz": 643,
+    "ratio": 1.14,
+    "home": 72,
+    "home_hz": 576,
+    "level_db": -36.0
+  },
+  "Forever Riser": {
+    "ref_hz": 1958,
+    "cc0_hz": 1960,
+    "cc127_hz": 1960,
+    "ratio": 1.0,
+    "home": 112,
+    "home_hz": 1957,
+    "level_db": -27.2
+  },
+  "Hard Rock": {
+    "ref_hz": 3804,
+    "cc0_hz": 3804,
+    "cc127_hz": 3804,
+    "ratio": 1.0,
+    "home": 92,
+    "home_hz": 3804,
+    "level_db": -25.1
+  },
+  "Hard Rock Organ": {
+    "ref_hz": 815,
+    "cc0_hz": 705,
+    "cc127_hz": 970,
+    "ratio": 1.38,
+    "home": 72,
+    "home_hz": 808,
+    "level_db": -26.8
+  },
+  "House Arp Plucks": {
+    "ref_hz": 962,
+    "cc0_hz": 156,
+    "cc127_hz": 3791,
+    "ratio": 24.26,
+    "home": 56,
+    "home_hz": 890,
+    "level_db": -23.9
+  },
+  "House Chords": {
+    "ref_hz": 1715,
+    "cc0_hz": 2113,
+    "cc127_hz": 4784,
+    "ratio": 2.26,
+    "home": 64,
+    "home_hz": 1758,
+    "level_db": -27.2
+  },
+  "Main Room Pluck Lead": {
+    "ref_hz": 1346,
+    "cc0_hz": 360,
+    "cc127_hz": 2871,
+    "ratio": 7.99,
+    "home": 64,
+    "home_hz": 1370,
+    "level_db": -24.9
+  },
+  "Mellow Vibe Piano": {
+    "ref_hz": 394,
+    "cc0_hz": 394,
+    "cc127_hz": 394,
+    "ratio": 1.0,
+    "home": 76,
+    "home_hz": 394,
+    "level_db": -21.6
+  },
+  "Old-Time Recording Keys": {
+    "ref_hz": 1070,
+    "cc0_hz": 1070,
+    "cc127_hz": 1070,
+    "ratio": 1.0,
+    "home": 84,
+    "home_hz": 1070,
+    "level_db": -23.7
+  },
+  "Plucked Nylon Guitar": {
+    "ref_hz": 352,
+    "cc0_hz": 346,
+    "cc127_hz": 352,
+    "ratio": 1.02,
+    "home": 124,
+    "home_hz": 352,
+    "level_db": -21.9
+  },
+  "Pop Producer Keys": {
+    "ref_hz": 455,
+    "cc0_hz": 455,
+    "cc127_hz": 455,
+    "ratio": 1.0,
+    "home": 28,
+    "home_hz": 455,
+    "level_db": -22.4
+  },
+  "Pumping Pluck": {
+    "ref_hz": 1144,
+    "cc0_hz": 857,
+    "cc127_hz": 4240,
+    "ratio": 4.94,
+    "home": 0,
+    "home_hz": 1168,
+    "level_db": -26.7
+  },
+  "Seventies Clav": {
+    "ref_hz": 1559,
+    "cc0_hz": 1502,
+    "cc127_hz": 1545,
+    "ratio": 1.03,
+    "home": 4,
+    "home_hz": 1558,
+    "level_db": -24.4
+  },
+  "Small Amped Acoustic Piano": {
+    "ref_hz": 1611,
+    "cc0_hz": 1623,
+    "cc127_hz": 1623,
+    "ratio": 1.0,
+    "home": 100,
+    "home_hz": 1623,
+    "level_db": -20.3
+  },
+  "Smooth and Gentle": {
+    "ref_hz": 617,
+    "cc0_hz": 605,
+    "cc127_hz": 4707,
+    "ratio": 7.78,
+    "home": 12,
+    "home_hz": 615,
+    "level_db": -28.3
+  },
+  "Soul Organ": {
+    "ref_hz": 669,
+    "cc0_hz": 651,
+    "cc127_hz": 842,
+    "ratio": 1.29,
+    "home": 20,
+    "home_hz": 667,
+    "level_db": -24.2
+  },
+  "Steinway Grand Piano": {
+    "ref_hz": 925,
+    "cc0_hz": 925,
+    "cc127_hz": 925,
+    "ratio": 1.0,
+    "home": 76,
+    "home_hz": 925,
+    "level_db": -21.0
+  },
+  "String Ensemble": {
+    "error": "FAILED String Ensemble: 'String Ensemble' is a preset; only kits and patches load onto a track (loops: `audio import`)."
+  },
+  "Studio Grand": {
+    "ref_hz": 754,
+    "cc0_hz": 740,
+    "cc127_hz": 752,
+    "ratio": 1.02,
+    "home": 84,
+    "home_hz": 755,
+    "level_db": -24.5
+  },
+  "Tonewheel Organ": {
+    "ref_hz": 324,
+    "cc0_hz": 331,
+    "cc127_hz": 416,
+    "ratio": 1.26,
+    "home": 20,
+    "home_hz": 324,
+    "level_db": -23.6
+  },
+  "Way To Live Strings": {
+    "ref_hz": 2490,
+    "cc0_hz": 240,
+    "cc127_hz": 5526,
+    "ratio": 23.05,
+    "home": 60,
+    "home_hz": 2438,
+    "level_db": -25.7
+  },
+  "Worn Tape Piano": {
+    "ref_hz": 332,
+    "cc0_hz": 330,
+    "cc127_hz": 331,
+    "ratio": 1.0,
+    "home": 56,
+    "home_hz": 332,
+    "level_db": -25.6
+  },
+  "Wurlitzer Classic": {
+    "ref_hz": 562,
+    "cc0_hz": 561,
+    "cc127_hz": 563,
+    "ratio": 1.0,
+    "home": 108,
+    "home_hz": 563,
+    "level_db": -22.5
+  }
+}

@@ -1,0 +1,30 @@
+# Techno: driving four on the floor at 125-140 BPM, 909s, minimal harmony, hypnotic stabs.
+name: techno
+title: Techno
+aliases: [minimal techno, detroit techno, industrial techno]
+tempo: {min: 125, max: 140, default: 130}
+swing: 50
+key: {mode: minor, common: [A minor, F minor, D minor]}
+session_players: [Tech House]
+loop_genre: techno
+parts:
+  drums: [Roland TR-909, Modern 909, Heavy Industry, Ibiza Tech]
+  bass: [Deep Techno FM Bass, Acid Etched Bass, Dark Glide Bass, Analog Resistance Bass]
+  keys: [Deep Techno Chords, Detroit Chord Riff]
+  lead: [Detroit Chords, Classic Rave Chord]
+  pad: [Dark Abyss, Deep Ambient Stack]
+loops:
+  - {genre: techno, instrument: Drums}
+  - {genre: techno, instrument: Bass}
+  - {genre: techno, instrument: Keyboards}
+patterns: []
+progressions: techno
+arrangement:
+  - {section: intro, bars: 32}
+  - {section: groove, bars: 32}
+  - {section: break, bars: 16}
+  - {section: peak, bars: 32}
+  - {section: outro, bars: 32}
+mix: {drums: 0, bass: -2, keys: -8, lead: -8, pad: -14}
+# D6: effects into each lift (hook/chorus/drop): swell (reverse cymbal), riser, sweep (filter)
+transitions: [swell, riser, sweep]

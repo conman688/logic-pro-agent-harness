@@ -1,0 +1,87 @@
+title: Rise Line
+genre: house
+tempo: 124.0
+key: F minor
+time_signature: 4/4
+swing: 54.0
+seed: 1
+progression: i VI III VII
+progression_name: classic minor
+sections:
+- name: intro
+  bars: 16
+- name: build
+  bars: 8
+- name: drop
+  bars: 16
+- name: break
+  bars: 16
+- name: drop
+  bars: 16
+- name: outro
+  bars: 16
+parts:
+- name: Drums
+  role: drums
+  source: drummer
+  style: Modern House
+  sound:
+  - House Heads
+  - Pure House
+  - Deep Bass House
+  play:
+  - break
+  - build
+  - drop
+  - outro
+- name: Bass
+  role: bass
+  transpose: 12
+  sound:
+  - Classic Slap House Bass
+  - Deep Groove Synth Bass
+  play:
+  - break
+  - drop
+- name: Keys
+  role: keys
+  sound:
+  - Classic House Organ
+  - House Chords
+  - Deluxe Classic
+  play:
+  - break
+  - build
+  - drop
+  - intro
+  - outro
+- name: Swell
+  role: fx
+  effect: swell
+  sound:
+  - Cymbal Swell
+  - Noise Sweep
+- name: Riser
+  role: fx
+  effect: riser
+  sound:
+  - Zippy Build-Up
+  - Forever Riser
+- name: Sweep
+  role: fx
+  effect: sweep
+  sound:
+  - Classic Analog Pad
+  - Classic House Organ
+  - House Chords
+loops: []
+mix:
+  drums: 0
+  bass: -2
+  keys: -6
+  loops: -8
+  fx: -8.0
+brief:
+  text: deep house, 124, F minor
+  unused_words: []
+  length: full

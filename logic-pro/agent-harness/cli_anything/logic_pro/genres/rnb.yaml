@@ -1,0 +1,43 @@
+# R&B / neo-soul: laid-back swung drums, extended chords on Rhodes/Wurli, soulful bass.
+name: rnb
+title: R&B / Neo-Soul
+aliases: [r&b, r and b, neo soul, neo-soul, soul]
+tempo: {min: 65, max: 100, default: 78}
+# H4: kick, clap, hats and bass planned together; free: the bass keeps its own line
+rhythm_section: free
+# beat drops: drums and bass stop before each hook and break every 8th verse bar
+breaks: true
+swing: 56
+key: {mode: minor, common: [E minor, A minor, Bb major, Eb major]}
+session_players: [Modern R&B, Neo Soul, Modern Motown]
+loop_genre: r&b
+# 2026-12-16 ("a lot of vibraphone and keyboard songs"): guitars, harp, bells, kalimba, koto and
+# plucks join (probed in Logic: all sound where written); the seed picks among the first three
+parts:
+  drums: [Soul Fire, Neo Soul, Slow Jam, Motown Revisited, Dusty Fingers]
+  bass: [Contemporary Soul, Vintage Soul, Solid Soul Electric Bass]
+  keys: [Classic Suitcase Mk IV, Classical Acoustic Guitar, Wurlitzer Classic, Deluxe Modern, Soul Organ]
+  pad: [Comfort, Classic Pad]
+  strings: [Smooth and Gentle, Way To Live Strings]
+  motif: [Glass Bells, Harp, Sweet Overdrive Kalimba, Vibraphone, Marimba]
+  counter: [Flute Solo, Mellotron Flute]
+# H2: parts beyond one Keys track (song.LAYER_ROLES); the pad layer takes `pad`, else `strings`
+layers: [motif, counter, pad]
+loops:
+  - {genre: r&b, instrument: Keyboards}
+  - {genre: r&b, instrument: Drums}
+  - {genre: r&b, instrument: Bass}
+patterns: [Laid Back Soul Bass 01, Laid Back Soul Chords 01, Laid Back Soul Chords 02]
+progressions: r&b
+arrangement:
+  - {section: intro, bars: 4}
+  - {section: verse, bars: 16}
+  - {section: pre, bars: 4}
+  - {section: hook, bars: 8}
+  - {section: verse, bars: 16}
+  - {section: hook, bars: 8}
+  - {section: bridge, bars: 8}
+  - {section: hook, bars: 8}
+mix: {drums: -1, bass: -3, keys: 0, pad: -10, strings: -10}
+# D6: effects into each lift (hook/chorus/drop): swell (reverse cymbal), riser, sweep (filter)
+transitions: [swell]

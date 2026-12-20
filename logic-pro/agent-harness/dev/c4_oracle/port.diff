@@ -1,0 +1,257 @@
+--- cli_anything/logic_pro/core/patterns.py	2026-12-08 19:03:32
++++ /private/tmp/claude-501/s/411070654877/scratchpad/pv2.py	2026-12-09 22:04:18
+@@ -26,6 +26,7 @@
+ from __future__ import annotations
+ 
+ import plistlib
++import math
+ import random
+ from dataclasses import dataclass, field, replace
+ 
+@@ -56,6 +57,7 @@
+     repeats: int           # extra hits inside the step (0 = one hit)
+     probability: int       # percent
+     ticks: int             # step length in Logic ticks
++    seeded: bool = False   # a ProbabilitySeed is stored (Logic rolls with its own generator)
+ 
+ 
+ @dataclass(frozen=True)
+@@ -90,6 +92,8 @@
+     scale_root: int
+     scale: tuple[int, ...] | None   # semitones above the root; None = off/chromatic
+     legato: bool
++    scale_mode_id: int | None = None   # stored ScaleMode: 1 major, 2 minor, 3 neither
++    swing_grid: int = 240   # Logic ticks: SwingTiming 0 = 1/8 (480), 1 or absent = 1/16 (240)
+     unsupported: tuple[str, ...] = field(default=())
+ 
+     @property
+@@ -166,12 +170,13 @@
+                 repeats=max(0, int(s_node.get(f"{_K}NoteRepeatsKey", 0))),
+                 probability=int(s_node.get(f"{_K}ProbabilityKey", 100)),
+                 ticks=_ticks(s_node.get(f"{_K}ClockPerStepKey")) or r_ticks,
++                seeded=f"{_K}ProbabilitySeedKey" in s_node,
+             ))
+         start = int(r.get(f"{_K}StartIndexKey", 0))
+         end = min(int(r.get(f"{_K}EndIndexKey", len(steps))), len(steps))
+         if end <= start:
+             continue
+-        mode = int(r_node.get(f"{_K}NextStepModeKey", 0))
++        mode = int(r_node.get(f"{_K}NextStepModeKey", seq_node.get(f"{_K}NextStepModeKey", 0)))
+         rows.append(Row(
+             name=r.get(f"{_K}RowNameKey"), start=start, end=end, ticks=r_ticks,
+             direction=DIRECTIONS.get(mode, "forward"),
+@@ -186,6 +191,8 @@
+         swing=_swing(seq_node), scale_name=scale_name,
+         scale_root=int(seq_note.get(f"{_K}NoteScaleRootKey", 0)) % 12, scale=scale,
+         legato=bool(seq_node.get(f"{_K}LegatoKey", False)),
++        scale_mode_id=(seq_note.get(f"{_K}NoteScaleKey") or {}).get(f"{_K}ScaleModeKey"),
++        swing_grid=480 if (seq_node.get(f"{_K}SwingNodeKey") or {}).get("kStepSequencerSwingTimingKey") == 0 else 240,
+         unsupported=tuple(sorted(unsupported)))
+ 
+ 
+@@ -213,7 +220,7 @@
+ 
+ def snap_to_scale(pitch: int, root: int, scale: tuple[int, ...]) -> int:
+     """Nearest scale tone (ties resolve downwards). PROVISIONAL: Logic's rule unverified."""
+-    for delta in (0, -1, 1, -2, 2, -3, 3):
++    for delta in (0, 1, -1, 2, -2, 3, -3):
+         if (pitch + delta - root) % 12 in scale:
+             return pitch + delta
+     return pitch
+@@ -239,7 +246,7 @@
+     (scale Off, pentatonic-less names, chromatic) estimates the key from the notes."""
+     if pattern.is_drums:
+         return None
+-    mode = scale_mode(pattern.scale_name)
++    mode = {1: "major", 2: "minor", 3: None}.get(pattern.scale_mode_id, scale_mode(pattern.scale_name))
+     if pattern.scale and mode:
+         return pattern.scale_root, mode, "stored"
+     from cli_anything.logic_pro.core.theory import estimate_key
+@@ -261,12 +268,11 @@
+     from cli_anything.logic_pro.core.theory import note_name
+ 
+     found = pattern_key(pattern)
+-    if found is None:
++    if found is None or found[2] != "stored":
+         return 0, pattern.scale_root, None, {}
+     src_pc, src_mode, source = found
+     dst_pc, dst_mode = parse_key(key)
+-    shift = (dst_pc - src_pc) % 12
+-    shift -= 12 if shift > 6 else 0
++    shift = dst_pc - src_pc          # Logic: the raw root difference (A minor -> C major = -9)
+     info = {"source_key": f"{note_name(src_pc, f'{note_name(src_pc)} {src_mode}')} {src_mode}",
+             "source_key_from": source}
+     mode_map = None
+@@ -286,6 +292,11 @@
+ 
+ # ── rendering ─────────────────────────────────────────────────────────────
+ 
++def q64(fraction: float) -> float:
++    """Logic quantises step fractions (gate, offset) up to 1/64 of the step."""
++    return math.ceil(round(fraction * 64, 6)) / 64
++
++
+ def swing_delay(position: float, grid: float, percent: float) -> float:
+     """Delay (same unit as ``grid``) for an event at ``position`` under MPC-style swing:
+     the second of each pair of ``grid`` steps moves to ``percent`` % of the pair."""
+@@ -303,13 +314,31 @@
+     if row.direction == "reverse":
+         cycle = forward[::-1]
+     elif row.direction == "pingpong":
+-        cycle = forward + forward[-2:0:-1]
++        cycle = forward + forward[::-1]   # Logic's ping-pong plays both end steps twice
+     else:
+         cycle = forward
+     while True:
+         if row.direction == "random":
+             cycle = [rng.choice(forward) for _ in forward]
+         yield from cycle
++
++
++def tie_groups(row: Row) -> dict[int, int]:
++    """Step index -> index of the tied step whose note it belongs to (silent if disabled).
++
++    A tie joins step i to step i+1 (by index, whatever the play direction) and goes on
++    while the joined step has its own tie set; joined steps never retrigger."""
++    groups: dict[int, int] = {}
++    for i in range(row.start, row.end):
++        s = row.steps[i]
++        if not s.tie or i in groups:      # a disabled tied step silences the steps it joins
++            continue
++        groups[i] = i
++        j = i
++        while row.steps[j].tie and j + 1 < row.end and (j + 1) not in groups:
++            j += 1
++            groups[j] = i
++    return groups
+ 
+ 
+ def _check_swing(percent: float | None) -> None:
+@@ -319,7 +348,7 @@
+ 
+ def render_pattern(pattern: Pattern, beats: float | None = None, swing: float | None = None,
+                    seed: int = 0, probability: str = "seeded",
+-                   key: str | None = None) -> tuple[list[Note], dict]:
++                   key: str | None = None, trace: list | None = None) -> tuple[list[Note], dict]:
+     """Render ``pattern`` for ``beats`` (default: one loop) into notes.
+ 
+     ``swing`` overrides the stored swing (percent, applied on each row's step grid).
+@@ -334,21 +363,43 @@
+     if total <= 0:
+         raise ValueError(f"Pattern {pattern.name!r} has no steps to render")
+     transpose, src_root, mode_map, key_info = 0, pattern.scale_root, None, {}
++    snap_key = None
+     if key and not pattern.is_drums:
+-        transpose, src_root, mode_map, key_info = key_move(pattern, key)
++        if pattern.scale_name is None:     # no stored scale: Logic snaps every note to the key
++            from cli_anything.logic_pro.core.catalog import parse_key
++            dst_pc, dst_mode = parse_key(key)
++            snap_key = (dst_pc, NATURAL_MINOR if dst_mode == "minor" else MAJOR)
++        else:
++            transpose, src_root, mode_map, key_info = key_move(pattern, key)
+     notes: list[Note] = []
+     stats = {"dropped_by_probability": 0, "snapped_to_scale": 0}
+     for r_idx, row in enumerate(pattern.rows):
++        row_first = len(notes)
+         rng = random.Random(f"{seed}:{pattern.name}:{r_idx}")
+         pct = swing if swing is not None else (row.swing or pattern.swing or STRAIGHT)
+         visits: list[tuple[int, int, int]] = []   # (step index, start tick, ticks)
+         t = 0
++        horizon = total + sum(row.steps[i].ticks for i in range(row.start, row.end))
+         for idx in _order(row, rng):
+-            if t >= total:
++            if t >= horizon:   # one cycle past the end: a tie running over the end holds on
+                 break
+             visits.append((idx, t, row.steps[idx].ticks))
+             t += row.steps[idx].ticks
++        groups = tie_groups(row)
++        consumed: set[int] = set()
+         for v, (idx, start, ticks) in enumerate(visits):
++            if v in consumed:
++                continue
++            head = groups.get(idx)
++            run = [v]
++            if head is not None:
++                # consecutive visits of one tie group sound as one note from the first of
++                # them (in reverse play that is the step the head ties into)
++                while run[-1] + 1 < len(visits) and groups.get(visits[run[-1] + 1][0]) == head \
++                        and visits[run[-1] + 1][1] == visits[run[-1]][1] + visits[run[-1]][2]:
++                    run.append(run[-1] + 1)
++                consumed.update(run[1:])
++                idx = head
+             step = row.steps[idx]
+             if not step.enabled:
+                 continue
+@@ -364,32 +415,33 @@
+                     pitch = snapped
+                 if mode_map:
+                     pitch = map_mode(pitch, src_root, *mode_map)
++                if snap_key:
++                    pitch = snap_to_scale(pitch, *snap_key)
+                 pitch += transpose
+             if not 0 <= pitch <= 127:
+                 continue
+-            # tie chain: the note holds through following steps that are not enabled;
+-            # it ends legato at the next enabled step, else at the last tied step's gate
+-            length = ticks * step.gate
+-            if step.tie:
+-                held, j, tied, last = ticks, v + 1, True, ticks
+-                while tied and j < len(visits):
+-                    nxt = row.steps[visits[j][0]]
+-                    if nxt.enabled:
+-                        break
+-                    last = visits[j][2]
+-                    held += last
+-                    tied = nxt.tie
+-                    j += 1
+-                length = held if tied else held - last * (1 - step.gate)
+-            delay = swing_delay(start, row.ticks, pct) + step.offset * ticks
++            gate = q64(step.gate)
++            length = ticks * gate
++            span = ticks
++            if len(run) > 1:
++                # a tie holds the note through the tied-into steps (enabled or not: they
++                # never retrigger); the head step's gate applies to the whole tied span
++                span = sum(visits[k][2] for k in run)
++                length = span * gate
++            delay = q64(step.offset) * ticks
+             hits = step.repeats + 1
+             for h in range(hits):
+-                at = start + delay + h * ticks / hits
++                at = start + delay + h * span / hits
++                if h == 0:   # swing moves a step (on an odd grid line), not its repeat hits
++                    at += swing_delay(at, pattern.swing_grid, pct)
+                 if at < 0 or at >= total:
+                     continue
+-                dur = (ticks / hits) * step.gate if hits > 1 else length
++                dur = (span / hits) * gate if hits > 1 else length
+                 dur = max(1.0, min(dur, total - at))
+                 notes.append(Note(at / LOGIC_PPQ, dur / LOGIC_PPQ, pitch, max(1, min(127, step.velocity))))
++                if trace is not None:
++                    trace.append((notes[-1], step.probability < 100))
++        notes[row_first:] = truncate_overlaps(notes[row_first:])
+     notes.sort(key=lambda n: (n.start, n.pitch))
+     info = {
+         "pattern": pattern.name, "category": pattern.category, "drums": pattern.is_drums,
+@@ -405,6 +457,21 @@
+     return notes, info
+ 
+ 
++def truncate_overlaps(notes: list[Note]) -> list[Note]:
++    """Within one row a note ends where the row's next note starts (rows play monophonically)."""
++    out = []
++    by_pitch: dict[int, list[Note]] = {}
++    for n in sorted(notes, key=lambda n: (n.start, -n.length)):
++        by_pitch.setdefault(n.pitch, []).append(n)
++    for pitch, ns in by_pitch.items():
++        for i, n in enumerate(ns):
++            nxt = next((m.start for m in ns[i + 1:] if m.start > n.start + 1e-9), None)
++            if nxt is not None and n.start + n.length > nxt:
++                n = Note(n.start, nxt - n.start, n.pitch, n.velocity)
++            out.append(n)
++    return out
++
++
+ # ── groove on any note list ───────────────────────────────────────────────
+ 
+ def apply_swing(notes: list[Note], percent: float, grid: float = 0.25) -> list[Note]:

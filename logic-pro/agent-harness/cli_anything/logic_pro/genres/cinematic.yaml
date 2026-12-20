@@ -1,0 +1,29 @@
+# Cinematic: slow, wide, pads and soundscapes, pulsing rhythmic synths, big low end.
+name: cinematic
+title: Cinematic
+aliases: [film score, score, trailer, epic]
+tempo: {min: 60, max: 120, default: 90}
+swing: 50
+key: {mode: minor, common: [D minor, C minor, E minor]}
+session_players: [Simple Pad]
+loop_genre: cinematic
+parts:
+  drums: [Cinematic Funk, Heavy Industry]
+  bass: [Dark Drone Bass, Big Stadium Bass, Cloud Bass]
+  keys: [Curious Hammers, Mellow Vibe Piano, Steinway Grand Piano]
+  pad: [Cinematic Suspense, Above The Clouds, Beyond Deep Skies]
+  strings: [Authentic Strings, Smooth and Gentle, Way To Live Strings, String Ensemble]
+  fx: [Forever Riser, Cosmic Impacts, Chord Swell Riser]
+loops:
+  - {genre: cinematic, instrument: Strings}
+  - {genre: cinematic}
+patterns: [Cinematic Funk 01, Cinematic Funk 02]
+progressions: cinematic
+arrangement:
+  - {section: intro, bars: 8}
+  - {section: build, bars: 16}
+  - {section: climax, bars: 16}
+  - {section: resolve, bars: 8}
+mix: {drums: -3, bass: -4, keys: -6, pad: -6, strings: 0, fx: -10}
+# D6: effects into each lift (hook/chorus/drop): swell (reverse cymbal), riser, sweep (filter)
+transitions: [swell, riser, sweep]

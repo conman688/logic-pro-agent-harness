@@ -1,0 +1,48 @@
+# Trap: half-time feel at 130-160 BPM (felt at 65-80), 808 bass with glides, fast hats.
+# Seeded from the Trap Session Player (Trap Heat) and the catalogue's trap kits and 808 patches.
+name: trap
+title: Trap
+aliases: [trap beat, atl]
+tempo: {min: 130, max: 160, default: 140, feel: half-time}
+# H4: kick, clap, hats and bass planned together; kick: the bass plays on the kicks (trap: 808 patches)
+rhythm_section: kick
+# beat drops: drums and bass stop before each hook and break every 8th verse bar
+breaks: true
+# H4 step 2: the hats roll (1/32 and triplet runs that ramp), more in the hook than the verse
+hat_rolls: true
+# H4: the 808 slides into each new note and hops an octave in lifts (pitch bend; an 808 whose
+# bend reaches an octave: Deep 808 Bass or Chrome 808 Bass, measured 2026-12-16)
+glides: true
+swing: 50
+key: {mode: minor, common: [C minor, F minor, G minor, C# minor]}
+session_players: [Trap, Electro Trap]
+loop_genre: trap
+# 2026-12-16 ("a lot of vibraphone and keyboard songs"): guitars, harp, bells, kalimba, koto and
+# plucks join (probed in Logic: all sound where written); the seed picks among the first three
+parts:
+  drums: [Trap Heat, 808 Flex, Tight Trap, Modern 808, Pawn Shop 808, Roland TR-808]
+  bass: [808 Bass, Deep 808 Bass, Chrome 808 Bass, 808 Mutation Bass, Crushed 808 Bass]
+  keys: [Dark Lo-Fi Piano, Plucked Nylon Guitar, Pop Producer Keys, Mellow Vibe Piano]
+  lead: [Bleepy Lead, Dark Edge Lead, Ambient Lead]
+  pad: [Dark Abyss, Classic Analog Pad, Cinematic Suspense]
+  motif: [Glass Bells, Koto, Warm Intro Plucks, Music Box, Vibraphone]
+  counter: [Flute Solo, Mellotron Flute]
+# H2: parts beyond one Keys track (song.LAYER_ROLES); the pad layer takes `pad`, else `strings`
+layers: [motif, counter, pad]
+loops:
+  - {genre: trap, instrument: Drums, bpm: 130-160}
+  - {genre: trap, instrument: Keyboards}
+  - {genre: hip hop, instrument: Bass, kind: midi}
+patterns: [808 Bass Machine 01, 808 Bass Machine 02, 808 Flex]
+progressions: trap
+arrangement:
+  - {section: intro, bars: 4}
+  - {section: hook, bars: 8}
+  - {section: verse, bars: 16}
+  - {section: hook, bars: 8}
+  - {section: verse, bars: 16}
+  - {section: hook, bars: 8}
+  - {section: outro, bars: 4}
+mix: {drums: 0, bass: 0, keys: -7, lead: -6, pad: -12}
+# D6: effects into each lift (hook/chorus/drop): swell (reverse cymbal), riser, sweep (filter)
+transitions: [swell, riser, sweep]

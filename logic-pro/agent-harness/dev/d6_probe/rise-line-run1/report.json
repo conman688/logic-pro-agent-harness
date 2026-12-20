@@ -1,0 +1,950 @@
+{
+  "title": "Rise Line",
+  "milestone": "D6 transitions (swell, riser, filter sweep)",
+  "started": "2026-12-12 14:54:51",
+  "commands": [
+    {
+      "step": "brief",
+      "command": [
+        "cli-anything-logic-pro",
+        "--json",
+        "song",
+        "brief",
+        "deep house, 124, F minor",
+        "--title",
+        "Rise Line",
+        "--out",
+        "~/Music/Logic/Rise-Line/song.yaml"
+      ],
+      "exit": 0,
+      "seconds": 0.5,
+      "features": [
+        "song brief adds the genre's transitions as fx parts (swell, riser, sweep)"
+      ],
+      "result": {
+        "ok": true,
+        "title": "Rise Line",
+        "genre": "house",
+        "tempo": 124.0,
+        "key": "F minor",
+        "time_signature": "4/4",
+        "swing": 54.0,
+        "seed": 1,
+        "progression": "i VI III VII",
+        "progression_name": "classic minor",
+        "sections": [
+          {
+            "name": "intro",
+            "bars": 16
+          },
+          {
+            "name": "build",
+            "bars": 8
+          },
+          {
+            "name": "drop",
+            "bars": 16
+          },
+          {
+            "name": "break",
+            "bars": 16
+          },
+          {
+            "name": "drop",
+            "bars": 16
+          },
+          {
+            "name": "outro",
+            "bars": 16
+          }
+        ],
+        "parts": [
+          {
+            "name": "Drums",
+            "role": "drums",
+            "source": "drummer",
+            "style": "Modern House",
+            "sound": [
+              "House Heads",
+              "Pure House",
+              "Deep Bass House"
+            ],
+            "play": [
+              "break",
+              "build",
+              "drop",
+              "outro"
+            ]
+          },
+          {
+            "name": "Bass",
+            "role": "bass",
+            "transpose": 12,
+            "sound": [
+              "Classic Slap House Bass",
+              "Deep Groove Synth Bass"
+            ],
+            "play": [
+              "break",
+              "drop"
+            ]
+          },
+          {
+            "name": "Keys",
+            "role": "keys",
+            "sound": [
+              "Classic House Organ",
+              "House Chords",
+              "Deluxe Classic"
+            ],
+            "play": [
+              "break",
+              "build",
+              "drop",
+              "intro",
+              "outro"
+            ]
+          },
+          {
+            "name": "Swell",
+            "role": "fx",
+            "effect": "swell",
+            "sound": [
+              "Cymbal Swell",
+              "Noise Sweep"
+            ]
+          },
+          {
+            "name": "Riser",
+            "role": "fx",
+            "effect": "riser",
+            "sound": [
+              "Zippy Build-Up",
+              "Forever Riser"
+            ]
+          },
+          {
+            "name": "Sweep",
+            "role": "fx",
+            "effect": "sweep",
+            "sound": [
+              "Classic Analog Pad",
+              "Classic House Organ",
+              "House Chords"
+            ]
+          }
+        ],
+        "loops": [],
+        "mix": {
+          "drums": 0,
+          "bass": -2,
+          "keys": -6,
+          "loops": -8,
+          "fx": -8.0
+        },
+        "brief": {
+          "text": "deep house, 124, F minor",
+          "unused_words": [],
+          "length": "full"
+        },
+        "warnings": [
+          "no rhythmic F minor melodic loop at 124 BPM for House; none placed (Logic 12.4 plays imported loops at their own tempo)"
+        ],
+        "written": "~/Music/Logic/Rise-Line/song.yaml"
+      }
+    },
+    {
+      "step": "render",
+      "command": [
+        "cli-anything-logic-pro",
+        "--json",
+        "song",
+        "render",
+        "~/Music/Logic/Rise-Line/song.yaml",
+        "~/Music/Logic/Rise-Line/preview.mid"
+      ],
+      "exit": 0,
+      "seconds": 0.2,
+      "features": [
+        "song render writes FX - tracks with CC11/CC74 ramps"
+      ],
+      "result": {
+        "ok": true,
+        "path": "~/Music/Logic/Rise-Line/preview.mid",
+        "format": "smf",
+        "type": 1,
+        "ticks_per_beat": 480,
+        "tempo_bpm": 124.0,
+        "time_signature": "4/4",
+        "key": "Fm",
+        "track_count": 7,
+        "note_count": 3230,
+        "markers": [
+          {
+            "beat": 0.0,
+            "bar": 1,
+            "text": "Intro"
+          },
+          {
+            "beat": 64.0,
+            "bar": 17,
+            "text": "Build"
+          },
+          {
+            "beat": 96.0,
+            "bar": 25,
+            "text": "Drop"
+          },
+          {
+            "beat": 160.0,
+            "bar": 41,
+            "text": "Break"
+          },
+          {
+            "beat": 224.0,
+            "bar": 57,
+            "text": "Drop 2"
+          },
+          {
+            "beat": 288.0,
+            "bar": 73,
+            "text": "Outro"
+          }
+        ],
+        "duration_seconds": 170.323,
+        "file_size": 24525,
+        "tracks": [
+          {
+            "index": 0,
+            "name": "Rise Line",
+            "notes": 0,
+            "channels": [],
+            "pitch_range": null,
+            "swing_16th": null
+          },
+          {
+            "index": 1,
+            "name": "Bass",
+            "notes": 191,
+            "channels": [
+              0
+            ],
+            "pitch_range": [
+              49,
+              56
+            ],
+            "swing_16th": null
+          },
+          {
+            "index": 2,
+            "name": "Keys",
+            "notes": 1434,
+            "channels": [
+              1
+            ],
+            "pitch_range": [
+              58,
+              80
+            ],
+            "swing_16th": null
+          },
+          {
+            "index": 3,
+            "name": "FX - Swell",
+            "notes": 2,
+            "channels": [
+              2
+            ],
+            "pitch_range": [
+              60,
+              60
+            ],
+            "swing_16th": null
+          },
+          {
+            "index": 4,
+            "name": "FX - Riser",
+            "notes": 2,
+            "channels": [
+              3
+            ],
+            "pitch_range": [
+              60,
+              60
+            ],
+            "swing_16th": null
+          },
+          {
+            "index": 5,
+            "name": "FX - Sweep",
+            "notes": 12,
+            "channels": [
+              4
+            ],
+            "pitch_range": [
+              58,
+              68
+            ],
+            "swing_16th": null
+          },
+          {
+            "index": 6,
+            "name": "Drums",
+            "notes": 1589,
+            "channels": [
+              9
+            ],
+            "pitch_range": [
+              36,
+              54
+            ],
+            "swing_16th": 61.25
+          }
+        ],
+        "track_order": [
+          "Bass",
+          "Keys",
+          "Swell",
+          "Riser",
+          "Sweep",
+          "Drums"
+        ],
+        "bars": 88,
+        "chords": [
+          "Fm",
+          "Db",
+          "Ab",
+          "Eb"
+        ]
+      }
+    },
+    {
+      "step": "build",
+      "command": [
+        "cli-anything-logic-pro",
+        "--json",
+        "song",
+        "build",
+        "~/Music/Logic/Rise-Line/song.yaml",
+        "--out",
+        "~/Music/Logic/Rise-Line"
+      ],
+      "exit": 4,
+      "seconds": 186.1,
+      "features": [
+        "song build",
+        "fx parts load their patches",
+        "fx faders over the Mackie Control",
+        "St Out headroom",
+        "section markers read back",
+        "audio verify: fx rise and brightness checks",
+        "section energy rise into each drop",
+        "cut before a drop (fx play through it)"
+      ],
+      "result": {
+        "ok": false,
+        "title": "Rise Line",
+        "genre": "house",
+        "tempo": 124.0,
+        "key": "F minor",
+        "bars": 88,
+        "project": "~/Music/Logic/Rise-Line/rise-line.logicx",
+        "drums": {
+          "source": "drummer",
+          "style": "Modern House",
+          "sections": {
+            "build": {
+              "bars": 8,
+              "kick_steps": [
+                0,
+                3,
+                4,
+                8,
+                12
+              ],
+              "hats_per_bar": 3.5,
+              "ghosts_per_bar": 0.75,
+              "swing": 61.24,
+              "fill_bars": [],
+              "build_bars": [
+                8
+              ]
+            },
+            "drop": {
+              "bars": 16,
+              "kick_steps": [
+                0,
+                3,
+                4,
+                8,
+                12
+              ],
+              "hats_per_bar": 6.88,
+              "ghosts_per_bar": 0.06,
+              "swing": 61.24,
+              "fill_bars": [
+                16
+              ],
+              "build_bars": []
+            },
+            "break": {
+              "bars": 16,
+              "kick_steps": [
+                0,
+                3,
+                4,
+                8,
+                12
+              ],
+              "hats_per_bar": 3.81,
+              "ghosts_per_bar": 0.69,
+              "swing": 61.24,
+              "fill_bars": [],
+              "build_bars": [
+                16
+              ]
+            },
+            "outro": {
+              "bars": 16,
+              "kick_steps": [
+                0,
+                3,
+                4,
+                8,
+                12
+              ],
+              "hats_per_bar": 4.0,
+              "ghosts_per_bar": 0.56,
+              "swing": 61.24,
+              "fill_bars": [
+                16
+              ],
+              "build_bars": []
+            }
+          }
+        },
+        "headroom": {
+          "strip": 8,
+          "db": -6.0,
+          "readback_db": -6.0,
+          "verified": true
+        },
+        "chords": [
+          "Fm",
+          "Db",
+          "Ab",
+          "Eb"
+        ],
+        "midi": "~/Music/Logic/Rise-Line/rise-line.mid",
+        "sounds": [
+          {
+            "part": "Bass",
+            "track": 1,
+            "sound": "Classic Slap House Bass",
+            "tried": []
+          },
+          {
+            "part": "Keys",
+            "track": 2,
+            "sound": "Classic House Organ",
+            "tried": []
+          },
+          {
+            "part": "Swell",
+            "track": 3,
+            "sound": "Cymbal Swell",
+            "tried": []
+          },
+          {
+            "part": "Riser",
+            "track": 4,
+            "sound": "Zippy Build-Up",
+            "tried": []
+          },
+          {
+            "part": "Sweep",
+            "track": 5,
+            "sound": "Classic Analog Pad",
+            "tried": []
+          },
+          {
+            "part": "Drums",
+            "track": 6,
+            "sound": "House Heads",
+            "tried": []
+          }
+        ],
+        "loops": [],
+        "mix": [
+          {
+            "track": 1,
+            "strip": 1,
+            "db": -2,
+            "readback_db": -2.0,
+            "verified": true
+          },
+          {
+            "track": 2,
+            "strip": 2,
+            "db": -6,
+            "readback_db": -6.0,
+            "verified": true
+          },
+          {
+            "track": 3,
+            "strip": 3,
+            "db": -8.0,
+            "readback_db": -8.0,
+            "verified": true
+          },
+          {
+            "track": 4,
+            "strip": 4,
+            "db": -8.0,
+            "readback_db": -8.0,
+            "verified": true
+          },
+          {
+            "track": 5,
+            "strip": 5,
+            "db": -8.0,
+            "readback_db": -8.1,
+            "verified": false
+          }
+        ],
+        "markers": {
+          "expected": [
+            {
+              "beat": 0.0,
+              "bar": 1,
+              "text": "Intro"
+            },
+            {
+              "beat": 64.0,
+              "bar": 17,
+              "text": "Build"
+            },
+            {
+              "beat": 96.0,
+              "bar": 25,
+              "text": "Drop"
+            },
+            {
+              "beat": 160.0,
+              "bar": 41,
+              "text": "Break"
+            },
+            {
+              "beat": 224.0,
+              "bar": 57,
+              "text": "Drop 2"
+            },
+            {
+              "beat": 288.0,
+              "bar": 73,
+              "text": "Outro"
+            }
+          ],
+          "found": [
+            {
+              "beat": 0.0,
+              "text": "Intro"
+            },
+            {
+              "beat": 64.0,
+              "text": "Build"
+            },
+            {
+              "beat": 96.0,
+              "text": "Drop"
+            },
+            {
+              "beat": 160.0,
+              "text": "Break"
+            },
+            {
+              "beat": 224.0,
+              "text": "Drop 2"
+            },
+            {
+              "beat": 288.0,
+              "text": "Outro"
+            }
+          ],
+          "missing": [],
+          "passed": true
+        },
+        "verify": {
+          "passed": false,
+          "failures": [
+            "Zippy Build-Up: rise: the effect does not rise into the downbeat (min 4.8 dB)"
+          ],
+          "inconclusive": [],
+          "tracks": [
+            {
+              "track": 1,
+              "name": "Classic Slap House Bass",
+              "midi_track": "Bass",
+              "passed": true,
+              "checks": [
+                {
+                  "piece": "notes",
+                  "passed": true
+                }
+              ]
+            },
+            {
+              "track": 2,
+              "name": "Classic House Organ",
+              "midi_track": "Keys",
+              "passed": true,
+              "checks": [
+                {
+                  "piece": "notes",
+                  "passed": true
+                }
+              ]
+            },
+            {
+              "track": 3,
+              "name": "Cymbal Swell",
+              "midi_track": "FX - Swell",
+              "passed": true,
+              "checks": [
+                {
+                  "piece": "rise",
+                  "passed": true,
+                  "min_rise_db": 29.4,
+                  "end_level_db": -27.4
+                }
+              ]
+            },
+            {
+              "track": 4,
+              "name": "Zippy Build-Up",
+              "midi_track": "FX - Riser",
+              "passed": false,
+              "checks": [
+                {
+                  "piece": "rise",
+                  "passed": false,
+                  "reason": "the effect does not rise into the downbeat (min 4.8 dB)",
+                  "min_rise_db": 4.8,
+                  "end_level_db": -30.0
+                },
+                {
+                  "piece": "brightness",
+                  "passed": true,
+                  "min_ratio": 3.02
+                }
+              ]
+            },
+            {
+              "track": 5,
+              "name": "Classic Analog Pad",
+              "midi_track": "FX - Sweep",
+              "passed": true,
+              "checks": [
+                {
+                  "piece": "rise",
+                  "passed": true,
+                  "min_rise_db": 15.6,
+                  "end_level_db": -26.9
+                },
+                {
+                  "piece": "brightness",
+                  "passed": true,
+                  "min_ratio": 1.98
+                }
+              ]
+            },
+            {
+              "track": 6,
+              "name": "House Heads",
+              "midi_track": "Drums",
+              "passed": true,
+              "checks": [
+                {
+                  "piece": "kick",
+                  "passed": true
+                },
+                {
+                  "piece": "snare",
+                  "passed": true
+                },
+                {
+                  "piece": "hat",
+                  "passed": true
+                },
+                {
+                  "piece": "cymbal",
+                  "passed": true
+                },
+                {
+                  "piece": "swing",
+                  "passed": true
+                }
+              ]
+            }
+          ],
+          "stems_dir": "~/Music/Logic/Rise-Line/stems",
+          "warnings": []
+        },
+        "bounce": {
+          "path": "~/Music/Logic/Rise-Line/rise-line-mix.wav",
+          "analysis": {
+            "channels": 2,
+            "sample_rate": 44100,
+            "bit_depth": 24,
+            "frames": 7511226,
+            "duration_seconds": 170.323,
+            "peak_dbfs": -8.8,
+            "rms_dbfs": -24.41,
+            "silent": false
+          },
+          "settings": {
+            "destinations": [
+              "Uncompressed"
+            ],
+            "file_type": "wav",
+            "bit_depth": 24,
+            "sample_rate": 44100,
+            "normalize": "off",
+            "dithering": "None",
+            "format": "Interleaved",
+            "mode": "Automatic",
+            "range": {
+              "start": "1 1 1 1",
+              "end": "89 1 1 1"
+            },
+            "include_audio_tail": false,
+            "add_to_project": false,
+            "add_to_music": null
+          }
+        },
+        "energy": {
+          "sections": [
+            {
+              "name": "intro",
+              "start_bar": 1,
+              "rms_db": -37.25
+            },
+            {
+              "name": "build",
+              "start_bar": 17,
+              "rms_db": -25.31
+            },
+            {
+              "name": "drop",
+              "start_bar": 25,
+              "rms_db": -22.62
+            },
+            {
+              "name": "break",
+              "start_bar": 41,
+              "rms_db": -23.79
+            },
+            {
+              "name": "drop",
+              "start_bar": 57,
+              "rms_db": -22.64
+            },
+            {
+              "name": "outro",
+              "start_bar": 73,
+              "rms_db": -25.07
+            }
+          ],
+          "rises": [
+            {
+              "section": "drop",
+              "start_bar": 25,
+              "from": "build",
+              "rise_db": 2.69,
+              "passed": true
+            },
+            {
+              "section": "drop",
+              "start_bar": 57,
+              "from": "break",
+              "rise_db": 1.15,
+              "passed": true
+            }
+          ],
+          "min_rise_db": 1.0,
+          "passed": true
+        },
+        "explain": [
+          "124 BPM, 4/4, F minor, 31 tracks, 6 regions",
+          "1. Classic Slap House Bass: Classic Slap House Bass | no inserts | Bass @ 1 1 (288.0 beats, 191 notes)",
+          "2. Classic House Organ: Classic House Organ | Phaser, St-Delay | Keys @ 1 1 (352.0 beats, 1434 notes)",
+          "3. Cymbal Swell: Cymbal Swell | no inserts | FX - Swell @ 1 1 (224.0 beats, 2 notes)",
+          "4. Zippy Build-Up: Zippy Build-Up | Channel EQ, Ensemble, Phaser, ModDel, St-Delay, Compressor | FX - Riser @ 1 1 (224.0 beats, 2 notes)",
+          "5. Classic Analog Pad: Classic Analog Pad | Tremolo, Tape Delay | FX - Sweep @ 1 1 (224.0 beats, 12 notes)",
+          "6. House Heads: House Heads | Channel EQ, ChromaGlow, Bitcrusher | Drums @ 1 1 (352.0 beats, 1589 notes)",
+          "7. Kick 1 - House Heads: Kick 1 - House Heads | Channel EQ, Enveloper | no regions",
+          "8. Kick 2 - House Heads: Kick 2 - House Heads | Channel EQ | no regions",
+          "9. Kick 3 - House Heads: Kick 3 - House Heads | Channel EQ | no regions",
+          "10. Snare 1 - House Heads: Snare 1 - House Heads | Channel EQ | no regions",
+          "11. Snare 2 - House Heads: Snare 2 - House Heads | no inserts | no regions",
+          "12. Snare 3 - House Heads: Snare 3 - House Heads | no inserts | no regions",
+          "13. Rim - House Heads: Rim - House Heads | Channel EQ, Compressor | no regions",
+          "14. Clap 1 - House Heads: Clap 1 - House Heads | no inserts | no regions",
+          "15. Clap 2 - House Heads: Clap 2 - House Heads | Enveloper, Channel EQ, Compressor, SmpleDly | no regions",
+          "16. Hi-Hat 1 - House Heads: Hi-Hat 1 - House Heads | Enveloper, Channel EQ, Channel EQ | no regions",
+          "17. Hi-Hat 2 - House Heads: Hi-Hat 2 - House Heads | Channel EQ, Enveloper, Channel EQ | no regions",
+          "18. Hi-Hat Open - House Heads: Hi-Hat Open - House Heads | Enveloper, Channel EQ | no regions",
+          "19. Crash - House Heads: Crash - House Heads | Channel EQ | no regions",
+          "20. Ride - House Heads: Ride - House Heads | no inserts | no regions",
+          "21. Conga 1 - House Heads: Conga 1 - House Heads | Channel EQ | no regions",
+          "22. Conga 2 - House Heads: Conga 2 - House Heads | no inserts | no regions",
+          "23. Conga 3 - House Heads: Conga 3 - House Heads | Channel EQ, Enveloper | no regions",
+          "24. Conga 4 - House Heads: Conga 4 - House Heads | no inserts | no regions",
+          "25. Shaker 1 - House Heads: Shaker 1 - House Heads | Channel EQ | no regions",
+          "26. Shaker 2 - House Heads: Shaker 2 - House Heads | no inserts | no regions",
+          "27. Cowbell - House Heads: Cowbell - House Heads | Enveloper, Channel EQ | no regions",
+          "28. Block - House Heads: Block - House Heads | Channel EQ | no regions",
+          "29. Metal Perc FX - House Heads: Metal Perc FX - House Heads | no inserts | no regions",
+          "30. Noise FX - House Heads: Noise FX - House Heads | no inserts | no regions",
+          "31. Cymbal FX - House Heads: Cymbal FX - House Heads | no inserts | no regions"
+        ],
+        "steps": [
+          {
+            "step": "render MIDI",
+            "ok": true,
+            "seconds": 0.1
+          },
+          {
+            "step": "import into a new project",
+            "ok": true,
+            "seconds": 11.1
+          },
+          {
+            "step": "save project",
+            "ok": true,
+            "seconds": 6.0
+          },
+          {
+            "step": "load Classic Slap House Bass on track 1 (Bass)",
+            "ok": true,
+            "seconds": 14.6
+          },
+          {
+            "step": "load Classic House Organ on track 2 (Keys)",
+            "ok": true,
+            "seconds": 9.6
+          },
+          {
+            "step": "load Cymbal Swell on track 3 (Swell)",
+            "ok": true,
+            "seconds": 9.7
+          },
+          {
+            "step": "load Zippy Build-Up on track 4 (Riser)",
+            "ok": true,
+            "seconds": 9.9
+          },
+          {
+            "step": "load Classic Analog Pad on track 5 (Sweep)",
+            "ok": true,
+            "seconds": 9.3
+          },
+          {
+            "step": "load House Heads on track 6 (Drums)",
+            "ok": true,
+            "seconds": 10.9
+          },
+          {
+            "step": "connect surface",
+            "ok": true,
+            "seconds": 2.4
+          },
+          {
+            "step": "fader 1 (track 1) to -2 dB",
+            "ok": true,
+            "seconds": 0.8
+          },
+          {
+            "step": "fader 2 (track 2) to -6 dB",
+            "ok": true,
+            "seconds": 0.6
+          },
+          {
+            "step": "fader 3 (track 3) to -8.0 dB",
+            "ok": true,
+            "seconds": 0.3
+          },
+          {
+            "step": "fader 4 (track 4) to -8.0 dB",
+            "ok": true,
+            "seconds": 0.7
+          },
+          {
+            "step": "fader 5 (track 5) to -8.0 dB",
+            "ok": true,
+            "seconds": 2.4
+          },
+          {
+            "step": "find St Out strip",
+            "ok": true,
+            "seconds": 2.9
+          },
+          {
+            "step": "St Out (strip 8) to -6 dB",
+            "ok": true,
+            "seconds": 0.3
+          },
+          {
+            "step": "save project",
+            "ok": true,
+            "seconds": 0.9
+          },
+          {
+            "step": "read markers back",
+            "ok": true,
+            "seconds": 7.6
+          },
+          {
+            "step": "verify every part",
+            "ok": true,
+            "seconds": 48.4
+          },
+          {
+            "step": "bounce",
+            "ok": true,
+            "seconds": 33.7
+          },
+          {
+            "step": "measure section energy",
+            "ok": true,
+            "seconds": 0.0
+          },
+          {
+            "step": "explain saved project",
+            "ok": true,
+            "seconds": 0.0
+          }
+        ],
+        "warnings": [],
+        "seconds": 182.2,
+        "report": "~/Music/Logic/Rise-Line/report.json"
+      }
+    }
+  ],
+  "features": [
+    "song brief adds the genre's transitions as fx parts (swell, riser, sweep)",
+    "song render writes FX - tracks with CC11/CC74 ramps",
+    "song build",
+    "fx parts load their patches",
+    "fx faders over the Mackie Control",
+    "St Out headroom",
+    "section markers read back",
+    "audio verify: fx rise and brightness checks",
+    "section energy rise into each drop",
+    "cut before a drop (fx play through it)"
+  ],
+  "bugs": [],
+  "earlier_runs": [],
+  "ok": false,
+  "finished": "2026-12-12 14:57:58"
+}

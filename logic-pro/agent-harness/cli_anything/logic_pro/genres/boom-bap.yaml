@@ -1,0 +1,42 @@
+# Boom bap: dusty swung drums, sampled-sounding keys, round bass. Seeded from the Boom Bap
+# Session Player (Dusty Fingers, 86 BPM) and the catalogue's "boom bap" loops.
+name: boom-bap
+title: Boom Bap
+aliases: [boombap, boom bap, golden era, hip hop, hip-hop, hiphop, rap]
+tempo: {min: 80, max: 95, default: 88}
+# H4: kick, clap, hats and bass planned together; kick: the bass plays on the kicks with its
+# own sounds below (soul basses, not 808s)
+rhythm_section: kick
+# beat drops: drums and bass stop before each hook and break every 8th verse bar
+breaks: true
+swing: 57
+key: {mode: minor, common: [G minor, A minor, D minor, C minor]}
+session_players: [Boom Bap]
+loop_genre: boom bap
+# 2026-12-16 ("a lot of vibraphone and keyboard songs"): guitars, harp, bells, kalimba, koto and
+# plucks join (probed in Logic: all sound where written); the seed picks among the first three
+parts:
+  drums: [Dusty Fingers, Dusty Road, Mixed Boom Bap, Future Breaks]
+  bass: [Vintage Soul, Solid Soul Electric Bass, Simple Foundation, Pulse Bass]
+  keys: [Classic Suitcase Mk IV, Acoustic Guitar, Dark Lo-Fi Piano, Worn Tape Piano, Seventies Clav, Bright Suitcase]
+  strings: [Dusty Strings]
+  motif: [Harp, Sweet Overdrive Kalimba, Marimba, Vibraphone, Music Box]
+  counter: [Flute Solo, Mellotron Flute]
+# H2: parts beyond one Keys track (song.LAYER_ROLES); the pad layer takes `pad`, else `strings`
+layers: [motif, counter, pad]
+loops:
+  - {genre: hip hop, instrument: Keyboards, bpm: 80-95, key: G minor}
+  - {genre: boom bap, instrument: Drums, bpm: 80-95}
+  - {genre: hip hop, instrument: Bass, bpm: 80-95}
+patterns: []   # Deep Dembow Beat is reggaeton; no installed pattern is tagged boom bap
+progressions: boom bap
+arrangement:
+  - {section: intro, bars: 4}
+  - {section: verse, bars: 16}
+  - {section: hook, bars: 8}
+  - {section: verse, bars: 16}
+  - {section: hook, bars: 8}
+  - {section: outro, bars: 4}
+mix: {drums: 0, bass: -3, keys: -6, strings: -10}
+# D6: effects into each lift (hook/chorus/drop): swell (reverse cymbal), riser, sweep (filter)
+transitions: [swell]

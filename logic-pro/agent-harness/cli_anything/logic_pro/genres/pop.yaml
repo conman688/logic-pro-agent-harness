@@ -1,0 +1,38 @@
+# Pop: bright, tight, four-chord loops, piano/synth hooks.
+name: pop
+title: Pop
+aliases: [modern pop, synth pop, synthpop]
+tempo: {min: 95, max: 128, default: 110}
+swing: 50
+key: {mode: major, common: [C major, G major, D major, A minor]}
+session_players: [Pop, Pop Rock, Synthpop, Indie Pop]
+loop_genre: pop
+# 2026-12-16 ("a lot of vibraphone and keyboard songs"): guitars, harp, bells, kalimba, koto and
+# plucks join (probed in Logic: all sound where written); the seed picks among the first three
+parts:
+  drums: [SoCal, Hollywood Haze, Studio, Portland]
+  bass: [Simple Foundation, Agile Synth Bass, Retro Crunch]
+  keys: [Pop Producer Keys, Acoustic Guitar, Studio Grand, Amplified Piano, Small Amped Acoustic Piano]
+  lead: [Anthemic Lead, 80s Pop Synth Brass]
+  pad: [Classic Analog Pad, Analog Waves]
+loops:
+  - {genre: pop, instrument: Keyboards}
+  - {genre: pop, instrument: Drums}
+patterns: []
+progressions: pop
+# an emotion's progressions only if every chord stays in the key: the walk-up's C7 and Fm6 sounded
+# odd in the pop ballad Hold On To Me (2026-12-16)
+diatonic: true
+arrangement:
+  - {section: intro, bars: 4}
+  - {section: verse, bars: 8}
+  - {section: pre, bars: 4}
+  - {section: chorus, bars: 8}
+  - {section: verse, bars: 8}
+  - {section: pre, bars: 4}
+  - {section: chorus, bars: 8}
+  - {section: bridge, bars: 8}
+  - {section: chorus, bars: 8}
+mix: {drums: 0, bass: -3, keys: -4, lead: -5, pad: -12}
+# D6: effects into each lift (hook/chorus/drop): swell (reverse cymbal), riser, sweep (filter)
+transitions: [swell, riser, sweep]
